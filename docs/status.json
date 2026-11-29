@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:12:05Z",
+  "updated_at": "2026-11-29T01:57:10Z",
   "kill_switch": false,
   "dlq_count": 0,
   "review_queue_count": 0,
@@ -24,24 +24,24 @@
     "invalid": 0
   },
   "latest_run": {
-    "event_id": "evt_9cbf5c9cdb41",
-    "run_id": "run_f2b640b3",
+    "event_id": "evt_852c6dffcce5",
+    "run_id": "run_3a33c5da",
     "entity_type": "run",
-    "entity_id": "run_f2b640b3",
+    "entity_id": "run_3a33c5da",
     "from_status": null,
     "to_status": "snapshot_written",
-    "reason": "runs/run_f2b640b3.json",
+    "reason": "runs/run_3a33c5da.json",
     "metrics": {
       "videos": 5,
       "cost_usd": 0.0
     },
     "actor": "worker-test",
-    "recorded_at": "2026-11-28T03:12:05Z"
+    "recorded_at": "2026-11-29T01:57:10Z"
   },
   "latest_run_detail": {
-    "run_id": "run_f2b640b3",
-    "started_at": "2026-11-28T03:11:44Z",
-    "ended_at": "2026-11-28T03:12:05Z",
+    "run_id": "run_3a33c5da",
+    "started_at": "2026-11-29T01:56:44Z",
+    "ended_at": "2026-11-29T01:57:10Z",
     "run_status": "partially_completed",
     "per_stage": {
       "discover": {
@@ -53,8 +53,8 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {},
-        "started_at": "2026-11-28T03:11:44Z",
-        "ended_at": "2026-11-28T03:12:05Z"
+        "started_at": "2026-11-29T01:56:44Z",
+        "ended_at": "2026-11-29T01:57:05Z"
       },
       "collect": {
         "status": "failed",
@@ -65,19 +65,18 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {
-          "YT_NO_TRANSCRIPT": 4,
-          "YT_SHORTS_DROP": 1
+          "YT_NO_TRANSCRIPT": 5
         },
-        "started_at": "2026-11-28T03:11:44Z",
-        "ended_at": "2026-11-28T03:12:05Z",
-        "reason": "YT_SHORTS_DROP",
-        "failure_detail": "duration 26s < 4min",
+        "started_at": "2026-11-29T01:56:44Z",
+        "ended_at": "2026-11-29T01:57:10Z",
+        "reason": "YT_NO_TRANSCRIPT",
+        "failure_detail": "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
         "failure_details": [
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
-          "duration 26s < 4min"
+          "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty"
         ]
       },
       "extract": {
@@ -134,18 +133,6 @@
   },
   "top_channels": [
     {
-      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
-      "total": 1,
-      "promoted": 0,
-      "inferred": 0,
-      "unverified": 1,
-      "rejected": 0,
-      "invalid": 0,
-      "clickbait_flags": 0,
-      "score": -0.3,
-      "tier": "red"
-    },
-    {
       "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
       "total": 1,
       "promoted": 0,
@@ -158,7 +145,7 @@
       "tier": "red"
     },
     {
-      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "channel_id": "UCaryEVfMEaoAlcekGSAstZw",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -192,11 +179,9 @@
       "clickbait_flags": 0,
       "score": -0.3,
       "tier": "red"
-    }
-  ],
-  "bottom_channels": [
+    },
     {
-      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
+      "channel_id": "UC5v-h_ftAt4wpur6Avt0GAg",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -206,7 +191,9 @@
       "clickbait_flags": 0,
       "score": -0.3,
       "tier": "red"
-    },
+    }
+  ],
+  "bottom_channels": [
     {
       "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
       "total": 1,
@@ -220,7 +207,19 @@
       "tier": "red"
     },
     {
-      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "channel_id": "UCaryEVfMEaoAlcekGSAstZw",
+      "total": 1,
+      "promoted": 0,
+      "inferred": 0,
+      "unverified": 1,
+      "rejected": 0,
+      "invalid": 0,
+      "clickbait_flags": 0,
+      "score": -0.3,
+      "tier": "red"
+    },
+    {
+      "channel_id": "UCv-spDeZBGYVUI9eGXGaLSg",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
