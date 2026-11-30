@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:57:10Z",
+  "updated_at": "2026-11-30T02:35:37Z",
   "kill_switch": false,
   "dlq_count": 0,
   "review_queue_count": 0,
@@ -24,24 +24,24 @@
     "invalid": 0
   },
   "latest_run": {
-    "event_id": "evt_852c6dffcce5",
-    "run_id": "run_3a33c5da",
+    "event_id": "evt_b899886a7f1f",
+    "run_id": "run_9a86d79c",
     "entity_type": "run",
-    "entity_id": "run_3a33c5da",
+    "entity_id": "run_9a86d79c",
     "from_status": null,
     "to_status": "snapshot_written",
-    "reason": "runs/run_3a33c5da.json",
+    "reason": "runs/run_9a86d79c.json",
     "metrics": {
       "videos": 5,
       "cost_usd": 0.0
     },
     "actor": "worker-test",
-    "recorded_at": "2026-11-29T01:57:10Z"
+    "recorded_at": "2026-11-30T02:35:37Z"
   },
   "latest_run_detail": {
-    "run_id": "run_3a33c5da",
-    "started_at": "2026-11-29T01:56:44Z",
-    "ended_at": "2026-11-29T01:57:10Z",
+    "run_id": "run_9a86d79c",
+    "started_at": "2026-11-30T02:35:14Z",
+    "ended_at": "2026-11-30T02:35:37Z",
     "run_status": "partially_completed",
     "per_stage": {
       "discover": {
@@ -53,8 +53,8 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {},
-        "started_at": "2026-11-29T01:56:44Z",
-        "ended_at": "2026-11-29T01:57:05Z"
+        "started_at": "2026-11-30T02:35:14Z",
+        "ended_at": "2026-11-30T02:35:32Z"
       },
       "collect": {
         "status": "failed",
@@ -67,8 +67,8 @@
         "failure_reasons": {
           "YT_NO_TRANSCRIPT": 5
         },
-        "started_at": "2026-11-29T01:56:44Z",
-        "ended_at": "2026-11-29T01:57:10Z",
+        "started_at": "2026-11-30T02:35:14Z",
+        "ended_at": "2026-11-30T02:35:37Z",
         "reason": "YT_NO_TRANSCRIPT",
         "failure_detail": "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
         "failure_details": [
@@ -145,7 +145,7 @@
       "tier": "red"
     },
     {
-      "channel_id": "UCaryEVfMEaoAlcekGSAstZw",
+      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -207,7 +207,7 @@
       "tier": "red"
     },
     {
-      "channel_id": "UCaryEVfMEaoAlcekGSAstZw",
+      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
