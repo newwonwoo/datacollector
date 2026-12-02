@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:49:06Z",
+  "updated_at": "2026-12-02T16:41:48Z",
   "kill_switch": false,
   "dlq_count": 0,
   "review_queue_count": 0,
@@ -24,24 +24,24 @@
     "invalid": 0
   },
   "latest_run": {
-    "event_id": "evt_f4a74b7d02dc",
-    "run_id": "run_d3da0dea",
+    "event_id": "evt_4dd2cfb5e3fb",
+    "run_id": "run_68f94df6",
     "entity_type": "run",
-    "entity_id": "run_d3da0dea",
+    "entity_id": "run_68f94df6",
     "from_status": null,
     "to_status": "snapshot_written",
-    "reason": "runs/run_d3da0dea.json",
+    "reason": "runs/run_68f94df6.json",
     "metrics": {
       "videos": 5,
       "cost_usd": 0.0
     },
     "actor": "worker-test",
-    "recorded_at": "2026-12-01T09:49:06Z"
+    "recorded_at": "2026-12-02T16:41:47Z"
   },
   "latest_run_detail": {
-    "run_id": "run_d3da0dea",
-    "started_at": "2026-12-01T09:48:42Z",
-    "ended_at": "2026-12-01T09:49:06Z",
+    "run_id": "run_68f94df6",
+    "started_at": "2026-12-02T16:41:23Z",
+    "ended_at": "2026-12-02T16:41:47Z",
     "run_status": "partially_completed",
     "per_stage": {
       "discover": {
@@ -53,8 +53,8 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {},
-        "started_at": "2026-12-01T09:48:42Z",
-        "ended_at": "2026-12-01T09:49:01Z"
+        "started_at": "2026-12-02T16:41:23Z",
+        "ended_at": "2026-12-02T16:41:42Z"
       },
       "collect": {
         "status": "failed",
@@ -67,8 +67,8 @@
         "failure_reasons": {
           "YT_NO_TRANSCRIPT": 5
         },
-        "started_at": "2026-12-01T09:48:42Z",
-        "ended_at": "2026-12-01T09:49:06Z",
+        "started_at": "2026-12-02T16:41:23Z",
+        "ended_at": "2026-12-02T16:41:47Z",
         "reason": "YT_NO_TRANSCRIPT",
         "failure_detail": "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
         "failure_details": [
@@ -133,7 +133,7 @@
   },
   "top_channels": [
     {
-      "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
+      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -145,7 +145,7 @@
       "tier": "red"
     },
     {
-      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
+      "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -195,7 +195,7 @@
   ],
   "bottom_channels": [
     {
-      "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
+      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -207,7 +207,7 @@
       "tier": "red"
     },
     {
-      "channel_id": "UC1lTdaINKPGOz6B93Ri4b6g",
+      "channel_id": "UClPMxhjK_shyu0zRbhHlFuw",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
