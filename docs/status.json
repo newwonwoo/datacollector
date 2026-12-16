@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:20:58Z",
+  "updated_at": "2026-12-16T09:28:54Z",
   "kill_switch": false,
   "dlq_count": 0,
   "review_queue_count": 0,
@@ -24,24 +24,24 @@
     "invalid": 0
   },
   "latest_run": {
-    "event_id": "evt_e7258f0d7169",
-    "run_id": "run_3aef9d77",
+    "event_id": "evt_cc1483a15a13",
+    "run_id": "run_a90537bb",
     "entity_type": "run",
-    "entity_id": "run_3aef9d77",
+    "entity_id": "run_a90537bb",
     "from_status": null,
     "to_status": "snapshot_written",
-    "reason": "runs/run_3aef9d77.json",
+    "reason": "runs/run_a90537bb.json",
     "metrics": {
       "videos": 5,
       "cost_usd": 0.0
     },
     "actor": "worker-test",
-    "recorded_at": "2026-12-15T15:20:57Z"
+    "recorded_at": "2026-12-16T09:28:53Z"
   },
   "latest_run_detail": {
-    "run_id": "run_3aef9d77",
-    "started_at": "2026-12-15T15:20:33Z",
-    "ended_at": "2026-12-15T15:20:57Z",
+    "run_id": "run_a90537bb",
+    "started_at": "2026-12-16T09:28:31Z",
+    "ended_at": "2026-12-16T09:28:53Z",
     "run_status": "partially_completed",
     "per_stage": {
       "discover": {
@@ -53,8 +53,8 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {},
-        "started_at": "2026-12-15T15:20:33Z",
-        "ended_at": "2026-12-15T15:20:53Z"
+        "started_at": "2026-12-16T09:28:31Z",
+        "ended_at": "2026-12-16T09:28:49Z"
       },
       "collect": {
         "status": "failed",
@@ -67,8 +67,8 @@
         "failure_reasons": {
           "YT_NO_TRANSCRIPT": 5
         },
-        "started_at": "2026-12-15T15:20:33Z",
-        "ended_at": "2026-12-15T15:20:57Z",
+        "started_at": "2026-12-16T09:28:31Z",
+        "ended_at": "2026-12-16T09:28:53Z",
         "reason": "YT_NO_TRANSCRIPT",
         "failure_detail": "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
         "failure_details": [
@@ -133,7 +133,7 @@
   },
   "top_channels": [
     {
-      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "channel_id": "UCwhN_dA6B2yDTcUDSYp4OQg",
       "total": 2,
       "promoted": 0,
       "inferred": 0,
@@ -183,7 +183,7 @@
   ],
   "bottom_channels": [
     {
-      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "channel_id": "UCwhN_dA6B2yDTcUDSYp4OQg",
       "total": 2,
       "promoted": 0,
       "inferred": 0,
