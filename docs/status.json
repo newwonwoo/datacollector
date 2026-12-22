@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:20:03Z",
+  "updated_at": "2026-12-22T02:37:24Z",
   "kill_switch": false,
   "dlq_count": 0,
   "review_queue_count": 0,
@@ -24,24 +24,24 @@
     "invalid": 0
   },
   "latest_run": {
-    "event_id": "evt_615497015eeb",
-    "run_id": "run_1dc3aa1d",
+    "event_id": "evt_7dc5404d1561",
+    "run_id": "run_ef1c68e8",
     "entity_type": "run",
-    "entity_id": "run_1dc3aa1d",
+    "entity_id": "run_ef1c68e8",
     "from_status": null,
     "to_status": "snapshot_written",
-    "reason": "runs/run_1dc3aa1d.json",
+    "reason": "runs/run_ef1c68e8.json",
     "metrics": {
       "videos": 5,
       "cost_usd": 0.0
     },
     "actor": "worker-test",
-    "recorded_at": "2026-12-21T00:20:02Z"
+    "recorded_at": "2026-12-22T02:37:24Z"
   },
   "latest_run_detail": {
-    "run_id": "run_1dc3aa1d",
-    "started_at": "2026-12-21T00:19:43Z",
-    "ended_at": "2026-12-21T00:20:02Z",
+    "run_id": "run_ef1c68e8",
+    "started_at": "2026-12-22T02:37:03Z",
+    "ended_at": "2026-12-22T02:37:24Z",
     "run_status": "partially_completed",
     "per_stage": {
       "discover": {
@@ -53,8 +53,8 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {},
-        "started_at": "2026-12-21T00:19:43Z",
-        "ended_at": "2026-12-21T00:19:58Z"
+        "started_at": "2026-12-22T02:37:03Z",
+        "ended_at": "2026-12-22T02:37:19Z"
       },
       "collect": {
         "status": "failed",
@@ -65,15 +65,16 @@
         "skipped": 0,
         "in_progress": 0,
         "failure_reasons": {
-          "YT_NO_TRANSCRIPT": 5
+          "YT_NO_TRANSCRIPT": 4,
+          "YT_SHORTS_DROP": 1
         },
-        "started_at": "2026-12-21T00:19:43Z",
-        "ended_at": "2026-12-21T00:20:02Z",
+        "started_at": "2026-12-22T02:37:03Z",
+        "ended_at": "2026-12-22T02:37:24Z",
         "reason": "YT_NO_TRANSCRIPT",
         "failure_detail": "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
         "failure_details": [
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
-          "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
+          "duration 29s < 4min",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty",
           "ytdlp:mweb:DownloadError | ytapi:RequestBlocked | timedtext:all-empty"
@@ -133,7 +134,7 @@
   },
   "top_channels": [
     {
-      "channel_id": "UCQeCS3ycadpiocHBY_YBFng",
+      "channel_id": "UCnellvbbGXMZpXJC4vYD3Lg",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -157,35 +158,11 @@
       "tier": "red"
     },
     {
-      "channel_id": "UC9xYgPep7E5GhJHehkF6rvw",
-      "total": 1,
+      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "total": 3,
       "promoted": 0,
       "inferred": 0,
-      "unverified": 1,
-      "rejected": 0,
-      "invalid": 0,
-      "clickbait_flags": 0,
-      "score": -0.3,
-      "tier": "red"
-    },
-    {
-      "channel_id": "UCWNL0sFUYtAWvPXTSLEMbLg",
-      "total": 1,
-      "promoted": 0,
-      "inferred": 0,
-      "unverified": 1,
-      "rejected": 0,
-      "invalid": 0,
-      "clickbait_flags": 0,
-      "score": -0.3,
-      "tier": "red"
-    },
-    {
-      "channel_id": "UC9OdxrtKsOxQCXpjNmaRMsw",
-      "total": 1,
-      "promoted": 0,
-      "inferred": 0,
-      "unverified": 1,
+      "unverified": 3,
       "rejected": 0,
       "invalid": 0,
       "clickbait_flags": 0,
@@ -195,7 +172,7 @@
   ],
   "bottom_channels": [
     {
-      "channel_id": "UCQeCS3ycadpiocHBY_YBFng",
+      "channel_id": "UCnellvbbGXMZpXJC4vYD3Lg",
       "total": 1,
       "promoted": 0,
       "inferred": 0,
@@ -219,11 +196,11 @@
       "tier": "red"
     },
     {
-      "channel_id": "UC9xYgPep7E5GhJHehkF6rvw",
-      "total": 1,
+      "channel_id": "UCHKRLOqgrKhIgoCKJ3UkNhg",
+      "total": 3,
       "promoted": 0,
       "inferred": 0,
-      "unverified": 1,
+      "unverified": 3,
       "rejected": 0,
       "invalid": 0,
       "clickbait_flags": 0,
